@@ -1,0 +1,17 @@
+[gd_scene load_steps=4 format=3 uid="uid://bk2xw7utoq086"]
+
+[ext_resource type="Script" path="res://Scripts/player.gd" id="1_qyfa7"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_dhryq"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_18iql"]
+
+[node name="Player" type="CharacterBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
+script = ExtResource("1_qyfa7")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = SubResource("SphereMesh_dhryq")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("SphereShape3D_18iql")
